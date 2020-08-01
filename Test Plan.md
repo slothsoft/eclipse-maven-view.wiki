@@ -1,0 +1,32 @@
+This test plan was created  and partially automated for issue [#17 Create Test Plan](https://github.com/slothsoft/eclipse-maven-view/issues/17).
+
+**Note:**
+
+- 🗷 are automated tests, ☐ means the test has to be executed manually
+
+
+
+## Open
+
+- **Precondition:** none
+- **Release Test:** nothing
+- **Automated Test:** [OpenTest](https://github.com/slothsoft/eclipse-maven-view/blob/master/de.slothsoft.mavenview.testplan/src/de/slothsoft/mavenview/testplan/OpenTest.java)
+
+
+|   #   | Use Case               | Windows | Linux |
+| :---- | ---------------------- | ------- | ----- |
+|  O.01 | **Open view by dialog**<br><ol><li>Open the selection dialog via _Run → Show View → Other..._</li><li>Search for "Maven"</li><li>Click "Maven" view and "Open"; the view should open without data</li></ol> | 🗷  | 🗷  |
+|  O.02 | **Open view by dialog with initial data**<br><ol><li>Create Maven Project</li><li>Open the selection dialog via _Run → Show View → Other..._</li><li>Search for "Maven"</li><li>Click "Maven" view and "Open"; the view should open with that project present</li></ol> | 🗷  | 🗷  |
+
+
+
+## Refresh
+
+- **Precondition:** one of the "Open" cases was executed
+- **Release Test:** nothing
+- **Automated Test:** [RefreshTest](https://github.com/slothsoft/eclipse-maven-view/blob/master/de.slothsoft.mavenview.testplan/src/de/slothsoft/mavenview/testplan/RefreshTest.java)
+
+
+|   #   | Use Case               | Windows | Linux |
+| :---- | ---------------------- | ------- | ----- |
+|  R.01 | **Refresh view**<br><ol><li>Create Maven Project</li><li>Click "Refresh" in the view; the view should now have that project present<li></ol> | 🗷  | 🗷  |
