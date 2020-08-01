@@ -1,5 +1,3 @@
-# How to Use This Plug-in
-
 ## Step 1 - Open View
 
 Use the menu _Window -> Show View -> Other.._ to select the view:
