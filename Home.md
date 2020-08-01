@@ -14,3 +14,4 @@ This allows you to quickly build your projects via Maven without searching for t
 # Developer Guide
 
 - [Release Process](https://github.com/slothsoft/eclipse-update-site/wiki/Release-Process)
+- [Test Plan](Test-Plan)
