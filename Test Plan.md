@@ -29,4 +29,23 @@ This test plan was created  and partially automated for issue [#17 Create Test P
 
 |   #   | Use Case               | Windows | Linux |
 | :---- | ---------------------- | ------- | ----- |
-|  R.01 | **Refresh view**<br><ol><li>Create Maven Project</li><li>Click "Refresh" in the view; the view should now have that project present<li></ol> | 🗷  | 🗷  |
+|  R.01 | **Refresh view**<br><ol><li>Create Maven Project</li><li>Click "Refresh" in the view; the view should now have that project present</li></ol> | 🗷  | 🗷   | 
+
+
+
+## Preferences
+
+- **Precondition:** none
+- **Release Test:** nothing
+- **Automated Test:** [PreferencesTest](https://github.com/slothsoft/eclipse-maven-view/blob/master/de.slothsoft.mavenview.testplan/src/de/slothsoft/mavenview/testplan/PreferencesTest.java)
+
+
+|   #   | Use Case               | Windows | Linux |
+| :---- | ---------------------- | ------- | ----- |
+|  P.01.a | **Initial Project Selection - All**<br><ol><li>Create Maven project with module</li><li>Open preferences via _Window → Preferences → Maven → Runs View_</li><li>Select "All projects" for "Initial Project Selection"</li><li>Click "Apply and Close"</li><li>Open view; the view should have both projects</ol> | 🗷  | 🗷   | 
+|  P.01.b | **Initial Project Selection - Root**<br><ol><li>Create Maven project with module</li><li>Open view</li><li>Open preferences via _Window → Preferences → Maven → Runs View_</li><li>Select "Root projects only" for "Initial Project Selection"</li><li>Click "Apply" then "Close";the view should have only the parent project</ol> | 🗷  | 🗷   | 
+|  P.02.a | **Displayed Phases 1**<br><ol><li>Create Maven project</li><li>Open preferences via _Window → Preferences → Maven → Runs View_</li><li>Select "install" for "Displayed phases"</li><li>Click "Apply and Close"</li><li>Open view; the view should only have one phase</ol> | 🗷  | 🗷   | 
+|  P.02.b | **Displayed Phases 2**<br><ol><li>Create Maven project</li><li>Open view</li><li>Open preferences via _Window → Preferences → Maven → Runs View_</li><li>Select "site site-deploy" for "Displayed phases"</li><li>Click "Apply" then "Close"; the view should only have two phases</ol> | 🗷  | 🗷   | 
+|  P.09 | **Preferences Default**<br><ol><li>Create Maven Project with module</li><li>Open view</li><li>Open preferences via _Window → Preferences → Maven → Runs View_</li><li>Select "Restore Defaults"</li><li>Click "Apply and Close"; the view should have only the parent project and all Maven phases</ol> | 🗷  | 🗷   | 
+
+
