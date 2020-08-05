@@ -38,7 +38,7 @@ Pressing the run button will spawn a Maven process like M2E does it:
 
 ## Preferences
 
-Open preferences via _Window → Preferences_ and then select _Maven → Runs View_ in the tree:
+Since version 1.1.0, you can open preferences via _Window → Preferences_ and then select _Maven → Runs View_ in the tree to see this page:
 
 ![preferences](readme/preferences.png)
 
