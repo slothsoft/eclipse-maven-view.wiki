@@ -1,7 +1,8 @@
 
-- [Step 1 - Open View](#step-1-open-view)
-- [Step 2 - Select Project and Run](#step-2-select-project-and-run)
-- [Step 3 - Watch It Go](#step-3-watch-it-go)
+- [Step 1 - Open View](#step-1---open-view)
+- [Step 2 - Select Project and Run](#step-2---select-project-and-run)
+- [Step 3 - Watch It Go](#step-3---watch-it-go)
+
 - [Additional Features](#additional-features)
 - [Known Problems](#known-problems)
 
@@ -43,8 +44,8 @@ Open preferences via _Window → Preferences_ and then select _Maven → Runs Vi
 ![preferences](readme/preferences.png)
 
 - **Initial Project Selection** - which projects to select on default
-    - **All projects** - all Maven projects are displayed
-    - **Root projects only** - only the top-most Maven project of each reactor is displayed
+    - _All projects_ - all Maven projects are displayed
+    - _Root projects only_ - only the top-most Maven project of each reactor is displayed
 - **Displayed Phases** - which Maven phases to display in the view
 
 
