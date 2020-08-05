@@ -3,8 +3,7 @@
 - [Step 2 - Select Project and Run](#step-2---select-project-and-run)
 - [Step 3 - Watch It Go](#step-3---watch-it-go)
 
-- [Additional Features](#additional-features)
-- [Known Problems](#known-problems)
+Also on this page: [Additional Features](#additional-features) and [Known Problems](#known-problems)
 
 
 # Step 1 - Open View
