@@ -1,4 +1,12 @@
-## Step 1 - Open View
+
+- [Step 1 - Open View](#step-1-open-view)
+- [Step 2 - Select Project and Run](#step-2-select-project-and-run)
+- [Step 3 - Watch It Go](#step-3-watch-it-go)
+- [Additional Features](#additional-features)
+- [Known Problems](#known-problems)
+
+
+# Step 1 - Open View
 
 Use the menu _Window -> Show View -> Other.._ to select the view:
 
@@ -8,7 +16,7 @@ You can also use "Quick Access" on the top right of the Eclipse IDE, just enter 
 
 
 
-## Step 2 - Select Project and Run
+# Step 2 - Select Project and Run
 
 You will get an overview of all the projects in the workflow with all Maven phases:
 
@@ -18,7 +26,7 @@ Just click one or multiple phases (like "clean" and "install") and click the "Ru
 
 
 
-## Step 3 - Watch It Go
+# Step 3 - Watch It Go
 
 Pressing the run button will spawn a Maven process like M2E does it:
 
@@ -26,11 +34,25 @@ Pressing the run button will spawn a Maven process like M2E does it:
 
 
 
+# Additional Features
+
+## Preferences
+
+Open preferences via _Window → Preferences_ and then select _Maven → Runs View_ in the tree:
+
+![preferences](readme/preferences.png)
+
+- **Initial Project Selection** - which projects to select on default
+    - **All projects** - all Maven projects are displayed
+    - **Root projects only** - only the top-most Maven project of each reactor is displayed
+- **Displayed Phases** - which Maven phases to display in the view
+
+
+
 # Known Problems
 
 - You cannot [#6 add](https://github.com/slothsoft/eclipse-maven-view/issues/6) or [#7 remove](https://github.com/slothsoft/eclipse-maven-view/issues/7) projects from the view
 - [#10 Adding / renaming / deleting projects will not refresh view automatically](https://github.com/slothsoft/eclipse-maven-view/issues/10)
-- [#11 Only the root projects are displayed on default](https://github.com/slothsoft/eclipse-maven-view/issues/11)
 - [#12 Tests are not skippable yet](https://github.com/slothsoft/eclipse-maven-view/issues/12)
 
 If you find another problem, please create an issue [here](https://github.com/slothsoft/eclipse-maven-view/issues/new)!
