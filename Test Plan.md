@@ -33,6 +33,21 @@ This test plan was created  and partially automated for issue [#17 Create Test P
 
 
 
+## Maven
+
+- **Precondition:** one of the "Open" cases was executed, at least one project is present
+- **Release Test:** nothing
+- **Automated Test:** [MavenTest](https://github.com/slothsoft/eclipse-maven-view/blob/master/de.slothsoft.mavenview.testplan/src/de/slothsoft/mavenview/testplan/MavenTest.java)
+
+
+|   #   | Use Case               | Windows | Linux |
+| :---- | ---------------------- | ------- | ----- |
+|  M.01 | **Run Maven Build**<br><ol><li>Select one phase</li><li>Click "Run Maven build"; the console should display the phase and the folder of the project</li></ol> | 🗷  | 🗷   | 
+|  M.02 | **Run Maven Build with multiple phases**<br><ol><li>Select multiple phases of the same project</li><li>Click "Run Maven build"; the console should display the phases</li></ol> | 🗷  | 🗷   | 
+|  M.03 | **Run Maven Build for multiple projects**<br><ol><li>Select multiple phases of multiple projects</li><li>Click "Run Maven build"; there should be multiple consoles</li></ol> | 🗷  | 🗷   | 
+
+
+
 ## Preferences
 
 - **Precondition:** none
