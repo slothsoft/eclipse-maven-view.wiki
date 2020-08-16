@@ -29,7 +29,8 @@ This test plan was created  and partially automated for issue [#17 Create Test P
 
 |   #   | Use Case               | Windows | Linux |
 | :---- | ---------------------- | ------- | ----- |
-|  R.01 | **Refresh view**<br><ol><li>Create Maven Project</li><li>Click "Refresh" in the view; the view should now have that project present</li></ol> | 🗷  | 🗷   | 
+|  R.01 | **Refresh view**<br><ol><li>Create Maven project</li><li>Click "Refresh" in the view; the view should now have that project present</li></ol> | 🗷  | 🗷   | 
+|  R.02 | **Refresh view for Maven launch Config**<br><ol><li>Create Maven launch config</li><li>Click "Refresh" in the view; the view should now have that launch config present</li></ol> | 🗷  | 🗷   | 
 
 
 
@@ -45,6 +46,7 @@ This test plan was created  and partially automated for issue [#17 Create Test P
 |  M.01 | **Run Maven Build**<br><ol><li>Select one phase</li><li>Click "Run Maven build"; the console should display the phase and the folder of the project</li></ol> | 🗷  | 🗷   | 
 |  M.02 | **Run Maven Build with multiple phases**<br><ol><li>Select multiple phases of the same project</li><li>Click "Run Maven build"; the console should display the phases</li></ol> | 🗷  | 🗷   | 
 |  M.03 | **Run Maven Build for multiple projects**<br><ol><li>Select multiple phases of multiple projects</li><li>Click "Run Maven build"; there should be multiple consoles</li></ol> | 🗷  | 🗷   | 
+|  M.04 | **Run Maven Build for launch config**<br><ol><li>Create a Maven launch config</li><li>Click "Refresh"; the project should have a new node with this launch config</li><li>Select the Maven launch config</li><li>Click "Run Maven build"; there should be a M2E consoles</li></ol> | 🗷  | 🗷   | 
 
 
 
