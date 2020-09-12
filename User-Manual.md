@@ -49,6 +49,17 @@ Since version 1.1.0, you can open preferences via _Window → Preferences_ and t
 
 
 
+## Change Displayed Projects
+
+Since version 1.1.0, you can add additional projects to the Maven view or remove projects:
+
+![change displayed projects](readme/change-displayed-projects.png)
+
+- ☑ - project is _always_ displayed
+- ▣ - project is displayed depending on the rules in the preferences
+- ☐ - project is _never_ displayed
+
+
 # Known Problems
 
 - You cannot [#6 add](https://github.com/slothsoft/eclipse-maven-view/issues/6) or [#7 remove](https://github.com/slothsoft/eclipse-maven-view/issues/7) projects from the view
